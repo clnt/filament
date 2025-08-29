@@ -35,7 +35,9 @@ trait InteractsWithParentRecord
             return;
         }
 
-        $this->parentRecord = $this->resolveParentRecord(request()->route()->parameters());
+        $parameters = request()->route()?->parameters() ?? request()->query();
+
+        $this->parentRecord = $this->resolveParentRecord($parameters);
 
         $this->authorizeParentRecordAccess();
     }
