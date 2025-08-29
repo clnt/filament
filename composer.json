@@ -41,7 +41,6 @@
             "packages/panels/src/global_helpers.php",
             "packages/panels/src/helpers.php",
             "packages/support/src/helpers.php",
-            "tests/helpers.php"
         ],
         "psr-4": {
             "Filament\\": [
@@ -64,6 +63,16 @@
             "Filament\\TranslationTool\\": "bin/TranslationTool/src",
             "Filament\\Upgrade\\": "packages/upgrade/src",
             "Filament\\Widgets\\": "packages/widgets/src"
+        }
+    },
+    "autoload-dev": {
+        "files": [
+            "tests/helpers.php"
+        ]
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-4.x-fix-nested-resource-testing": "4.0.x-dev"
         }
     },
     "config": {
