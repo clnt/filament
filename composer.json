@@ -71,6 +71,14 @@
         ]
     },
     "extra": {
+        "laravel": {
+            "providers": [
+                "Filament\\FilamentServiceProvider"
+            ],
+            "aliases": {
+                "Filament": "Filament\\Facades\\Filament"
+            }
+        },
         "branch-alias": {
             "dev-4.x-fix-nested-resource-testing": "4.0.x-dev"
         }
